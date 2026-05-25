@@ -1,0 +1,1 @@
+savedcmd_/home/ubuntu/second/hello.ko := ld -r -EL  -maarch64elf -z noexecstack --no-warn-rwx-segments --build-id=sha1  -T scripts/module.lds -o /home/ubuntu/second/hello.ko /home/ubuntu/second/hello.o /home/ubuntu/second/hello.mod.o
